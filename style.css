@@ -1,0 +1,75 @@
+:root {
+  --color-bg: oklch(17% 0.03 250);
+  --color-surface: oklch(22% 0.035 250);
+  --color-line: oklch(34% 0.04 250);
+  --color-text: oklch(93% 0.01 250);
+  --color-muted: oklch(74% 0.02 250);
+  --color-accent: oklch(82% 0.13 210);
+  --font-body: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem);
+  --text-hero: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  --space-section: clamp(2.5rem, 2rem + 2.5vw, 4.5rem);
+  --duration-fast: 150ms;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--color-bg); color: var(--color-text); }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.85;
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, oklch(40% 0.09 220 / 0.35), transparent 70%),
+    var(--color-bg);
+  min-height: 100vh;
+}
+
+main, header, footer { width: min(46rem, 100% - 2.5rem); margin-inline: auto; }
+
+header { padding-block: var(--space-section) 1.5rem; }
+
+.brand {
+  margin: 0;
+  font-size: var(--text-hero);
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+}
+
+.brand span { color: var(--color-accent); }
+
+.lead { margin: 1rem 0 0; color: var(--color-muted); max-width: 34rem; }
+
+h1.page { margin: 0; font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem); font-weight: 500; letter-spacing: 0.04em; }
+
+section { padding-block: 1.75rem; border-top: 1px solid var(--color-line); }
+
+h2 { margin: 0 0 0.75rem; font-size: 1.125rem; font-weight: 600; color: var(--color-accent); letter-spacing: 0.04em; }
+
+p, ul { margin: 0 0 0.85rem; }
+ul { padding-left: 1.25rem; }
+li + li { margin-top: 0.35rem; }
+
+table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; font-size: 0.9375rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--color-line); }
+th { color: var(--color-muted); font-weight: 500; white-space: nowrap; }
+tbody tr { background: var(--color-surface); }
+
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.875em; background: var(--color-surface); padding: 0.1em 0.35em; border-radius: 4px; }
+
+a { color: var(--color-accent); text-underline-offset: 0.2em; transition: color var(--duration-fast); }
+a:hover { color: var(--color-text); }
+a:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; border-radius: 2px; }
+
+.links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; padding: 0; list-style: none; }
+.links li + li { margin-top: 0; }
+
+footer { padding-block: 2rem var(--space-section); color: var(--color-muted); font-size: 0.875rem; border-top: 1px solid var(--color-line); }
+
+@media (max-width: 480px) {
+  th, td { padding: 0.5rem; }
+  th { white-space: normal; }
+}

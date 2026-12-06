@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>プライバシーポリシー — Alice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p><a href="./">← Alice</a></p>
+    <h1 class="page">プライバシーポリシー</h1>
+    <p class="lead">制定・最終改定：2026年12月6日</p>
+  </header>
+  <main>
+    <section aria-labelledby="scope">
+      <h2 id="scope">1. 対象</h2>
+      <p>Alice は、開発者が自分の Mac で自分のためだけに使う個人用のアシスタントです。Google アカウントでログインして使うのは開発者本人だけで、ほかの人に提供はしていません。このページは、Alice が Google から受け取る情報の扱いを説明するものです。</p>
+    </section>
+
+    <section aria-labelledby="data">
+      <h2 id="data">2. Google から受け取る情報と使い方</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">サービス</th><th scope="col">すること</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Gmail</th><td>メールを検索して読み、要約します。送信・削除・既読化・ラベルの変更はしません（その権限を求めません）。</td></tr>
+          <tr><th scope="row">Google ドライブ</th><td>ファイルを探して読みます。変更・削除・共有の変更はしません。</td></tr>
+          <tr><th scope="row">スプレッドシート</th><td>読みます。開発者が指定したシートにだけ行を追加します。</td></tr>
+          <tr><th scope="row">カレンダー</th><td>予定を読み、開発者自身の予定を登録・変更・削除します。ほかの人への招待はしません。</td></tr>
+          <tr><th scope="row">ToDo</th><td>読み、追加し、完了にします。</td></tr>
+          <tr><th scope="row">アナリティクス・Search Console</th><td>数値を読みます。設定は変えません。</td></tr>
+          <tr><th scope="row">メールアドレス</th><td>どのアカウントでログインしたかを確かめるために使います。</td></tr>
+        </tbody>
+      </table>
+      <p>これらの情報は、開発者本人の頼みごとに答えるため（要約、検索、予定の登録、朝の報告など）にだけ使います。広告、販売、利用者の追跡には使いません。</p>
+    </section>
+
+    <section aria-labelledby="store">
+      <h2 id="store">3. 保存</h2>
+      <ul>
+        <li>Google へのログインの鍵（更新トークン）は、開発者の Mac の中に暗号化して保存し、暗号の鍵は macOS のキーチェーンに置きます。外部のサーバーには保存しません。</li>
+        <li>Google の情報は必要なときに取得します。会話や作業の記録が開発者の Mac の中に残ることがあります。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="share">
+      <h2 id="share">4. 第三者への提供</h2>
+      <p>Google から受け取った情報を販売したり、第三者に渡したりはしません。ただし、頼みごとに答えるために、必要な部分を次の AI サービスに送って処理します。</p>
+      <ul>
+        <li>Anthropic の Claude（Alice の応答を作る AI）</li>
+        <li>OpenAI の ChatGPT（相談や見直しの機能を使うときだけ）</li>
+      </ul>
+      <p>送った内容の扱いは、それぞれのサービスの規約とプライバシーポリシーに従います。</p>
+    </section>
+
+    <section aria-labelledby="revoke">
+      <h2 id="revoke">5. 取り消しと削除</h2>
+      <p>Alice のコマンド <code>alice google-logout</code> で、Mac の中の鍵を消し、Google 側の許可も取り消します。Google アカウントの「サードパーティ製のアプリとサービス」からも、いつでも取り消せます。</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">6. お問い合わせ</h2>
+      <p>このポリシーについては、<a href="https://github.com/c-shojiiii/alice-site/issues">GitHub の Issues</a> からお問い合わせください。</p>
+    </section>
+
+    <section aria-labelledby="change">
+      <h2 id="change">7. 改定</h2>
+      <p>内容を変えたときは、このページを更新し、上の改定日を改めます。</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Alice の開発者</p>
+  </footer>
+</body>
+</html>
